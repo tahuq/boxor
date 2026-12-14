@@ -1,0 +1,4 @@
+[project]
+name = "boxor"
+version = "0.1.0"
+description = "Long path checks for file paths (python, single file, no dependencies)"
